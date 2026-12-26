@@ -1,0 +1,12 @@
+name: dart_first_steps_code
+description: Official companion source code for the book "Dart First Steps" by Mohammed Abdelmoniem.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  collection: ^1.18.0
+  http: ^1.2.0
+  intl: ^0.19.0

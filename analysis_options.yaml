@@ -1,0 +1,26 @@
+# Analyzer configuration for "Dart First Steps" companion source code.
+# Keeps IDE feedback clean and helpful for learners exploring the examples.
+
+analyzer:
+  errors:
+    # Educational examples frequently declare variables, helper members, or
+    # intentional demonstration patterns (null-safety comparisons, Set duplicates,
+    # @override typo examples, etc.) to illustrate Dart concepts.
+    unused_local_variable: ignore
+    unused_element: ignore
+    unused_field: ignore
+    dead_code: ignore
+    dead_code_catch_following_catch: ignore
+    dead_null_aware_expression: ignore
+    equal_elements_in_set: ignore
+    override_on_non_overriding_member: ignore
+    unnecessary_non_null_assertion: ignore
+    unnecessary_null_comparison: ignore
+
+linter:
+  rules:
+    avoid_print: false
+    prefer_const_constructors: false
+    prefer_const_declarations: false
+    prefer_final_locals: false
+    unnecessary_string_interpolations: false

@@ -1,0 +1,22 @@
+# Dart & Pub generated files
+.dart_tool/
+.packages
+build/
+pubspec.lock
+
+# IDE & Editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime sample files created when running file I/O lessons
+*.txt
+!LICENSE
+*.json
+*.log
